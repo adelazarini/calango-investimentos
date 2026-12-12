@@ -1,0 +1,12 @@
+ data_referencia | total_apolices | total_indenizacoes | valor_total_indenizacoes | total_alertas | total_conferencia_manual | total_normais |      ultima_atualizacao       
+-----------------+----------------+--------------------+--------------------------+---------------+--------------------------+---------------+-------------------------------
+ 2026-12-12      |             40 |                  3 |                 82250.00 |             0 |                       16 |            21 | 2026-12-12 19:36:22.741691-03
+(1 row)
+
+             flow_run_id              | data_referencia | total_municipios | total_ok | total_suspeitos | total_falhas |  status   | worker_hostname 
+--------------------------------------+-----------------+------------------+----------+-----------------+--------------+-----------+-----------------
+ 08b00d33-c00c-40f1-a632-0c4dba3126d1 | 2026-12-12      |               20 |       12 |               8 |            0 | concluida | 5e4b7d09a274
+ d7acf514-b324-433b-bfc3-f9e9284ac717 | 2026-12-12      |               20 |        0 |               0 |           20 | falha     | 5accf000ea84
+ 4ece26f6-6909-45e1-9bf8-66aec30d044f | 2026-12-12      |               20 |        0 |               0 |           20 | falha     | 5accf000ea84
+(3 rows)
+

@@ -1,0 +1,5 @@
+NAME                                     IMAGE                                COMMAND                  SERVICE          CREATED       STATUS                   PORTS
+calango-investimentos-postgres-1         postgres:16                          "docker-entrypoint.s…"   postgres         3 hours ago   Up 4 minutes (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+calango-investimentos-prefect-server-1   prefecthq/prefect:3.7.6-python3.12   "/usr/bin/tini -g --…"   prefect-server   3 hours ago   Up 4 minutes (healthy)   0.0.0.0:4200->4200/tcp, [::]:4200->4200/tcp
+calango-investimentos-prefect-worker-1   calango-agro-worker:3.7.6            "/usr/bin/tini -g --…"   prefect-worker   3 hours ago   Up 4 minutes             
+calango-investimentos-prefect-worker-2   calango-agro-worker:3.7.6            "/usr/bin/tini -g --…"   prefect-worker   3 hours ago   Up 4 minutes             

@@ -1,0 +1,19 @@
+# OS / Python
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local env (NUNCA versionar chaves de API)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Arquivos temporários de build/evidências
+evidencias/*.html

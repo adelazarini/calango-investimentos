@@ -1,0 +1,7 @@
+# Override para escalar os workers do work pool (ex.: crescimento para 400 municípios).
+# Uso:
+#   docker compose -f docker-compose.yml -f docker-compose.workers.yml up -d --build
+services:
+  prefect-worker:
+    deploy:
+      replicas: 4

@@ -1,0 +1,44 @@
+ data_referencia | apolice  |      municipio       |    cultura     | limite_chuva_mm | chuva_acumulada_30d_mm |      decisao       | valor_indenizacao | worker_hostname 
+-----------------+----------+----------------------+----------------+-----------------+------------------------+--------------------+-------------------+-----------------
+ 2026-12-12      | AGR-0001 | Uberlândia           | soja           |             180 |                  213.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0002 | Uberlândia           | milho          |             150 |                  213.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0003 | Uberaba              | cana-de-açúcar |             170 |                  216.5 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0004 | Uberaba              | soja           |             190 |                  216.5 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0005 | Patos de Minas       | milho          |             180 |                  170.7 | indenizacao        |          29750.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0006 | Patos de Minas       | feijão         |             140 |                  170.7 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0007 | Unaí                 | soja           |             200 |                  188.4 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0008 | Unaí                 | feijão         |             160 |                  188.4 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0009 | Paracatu             | soja           |             160 |                  160.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0010 | Paracatu             | milho          |             185 |                  160.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0011 | Montes Claros        | pastagem       |             150 |                  140.4 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0012 | Montes Claros        | milho          |             185 |                  140.4 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0013 | Janaúba              | banana         |             150 |                  149.3 | indenizacao        |          35000.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0014 | Janaúba              | feijão         |             190 |                  149.3 | indenizacao        |          17500.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0015 | Januária             | milho          |             160 |                    124 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0016 | Januária             | feijão         |             130 |                    124 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0017 | Teófilo Otoni        | café           |             130 |                  123.8 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0018 | Teófilo Otoni        | pastagem       |             160 |                  123.8 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0019 | Governador Valadares | pastagem       |             150 |                  118.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0020 | Governador Valadares | milho          |             110 |                  118.2 | conferencia_manual |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0021 | Varginha             | café           |             170 |                  238.8 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0022 | Varginha             | milho          |             140 |                  238.8 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0023 | Três Corações        | café           |             180 |                  283.6 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0024 | Três Corações        | pastagem       |             150 |                  283.6 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0025 | Lavras               | café           |             175 |                  255.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0026 | Lavras               | milho          |             150 |                  255.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0027 | Poços de Caldas      | café           |             170 |                  255.8 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0028 | Poços de Caldas      | batata         |             160 |                  255.8 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0029 | Guaxupé              | café           |             190 |                  315.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0030 | Guaxupé              | milho          |             150 |                  315.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0031 | Araxá                | soja           |             190 |                  262.6 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0032 | Araxá                | café           |             160 |                  262.6 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0033 | Patrocínio           | café           |             180 |                  237.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0034 | Patrocínio           | soja           |             170 |                  237.4 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0035 | Sete Lagoas          | milho          |             170 |                  210.7 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0036 | Sete Lagoas          | hortaliças     |             150 |                  210.7 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0037 | Divinópolis          | milho          |             160 |                  245.5 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0038 | Divinópolis          | pastagem       |             140 |                  245.5 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0039 | Juiz de Fora         | pastagem       |             150 |                  254.9 | normal             |              0.00 | 5e4b7d09a274
+ 2026-12-12      | AGR-0040 | Juiz de Fora         | hortaliças     |             160 |                  254.9 | normal             |              0.00 | 5e4b7d09a274
+(40 rows)
+
